@@ -10,6 +10,11 @@
 
 功能还比较简单。不过希望有朝一日能做出自己的视觉小说引擎。
 
+[PNAViewer](https://github.com/EienTokei/PNAViewer) – WillPlus/AdvHD 引擎 `.pna` 立绘文件的交互式查看器。  
+
+支持树形分组、差分切换、批量导出（笛卡尔积组合）、文件关联等。  
+写这个是因为想避免分发立绘组合爆炸的资产包，通过这个工具可直接查看和整理立绘资产。目前验证过两部游戏，基本稳定。
+
 ## 写过的
 
 [CSUnityAtxTool](https://github.com/EienTokei/CSUnityAtxTool) – 处理 `.atx` 资源文件的小工具。  
